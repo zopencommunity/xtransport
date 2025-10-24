@@ -1,5 +1,5 @@
 # bump: xtrans-version /XTRANS_VERSION="(.*)"/ https://www.x.org/releases/individual/lib/|re:/xtrans-([\d.]+).tar.gz/
-XTRANS_VERSION="1.5.0"
+XTRANS_VERSION="1.0.0"
 
 ###
 ### Build control file for the xtrans port
